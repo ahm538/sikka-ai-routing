@@ -3,33 +3,3 @@ uvicorn>=0.24.0
 pandas>=1.5.0
 networkx>=3.0.0
 pydantic>=2.0.0
-
-
-"""
-===================================================
-  Sekka UI (Gradio)
-===================================================
-
- cd "A:\My Lectures and Cources\Fourth Year\Graducation Project\Route Optimizer_Smart Search Engine\sekka_routing_api"
-   
-venv\Scripts\activate
-
-python app_gradio.py
-
->>> http://127.0.0.1:7860   
-"""
-
-"""
-===================================================
-===================================================
-Sekka API (FastAPI)
-===================================================
-
-cd "A:\My Lectures and Cources\Fourth Year\Graducation Project\Route Optimizer_Smart Search Engine\sekka_routing_api"
-   
-venv\Scripts\activate
-
-uvicorn src.main:app --reload --host 0.0.0.0 --port 8000
-
->>>> http://localhost:8000/docs
-"""
